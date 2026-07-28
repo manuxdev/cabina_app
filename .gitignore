@@ -1,0 +1,46 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Xcode
+*.xcodeproj
+*.xcworkspace
+DerivedData/
+xcuserdata/
+
+# App bundle (distribuido como release, no en el repo)
+Cabina.app
+
+# Local config / secrets
+.env
+.env.local
+*.local.json
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+
+# Archives
+*.ipa
+*.zip
+*.dmg
+*.tar.gz
+
+# Cache
+.cache/
